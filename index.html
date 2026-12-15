@@ -1,7 +1,7 @@
 <!doctype html>
 <!-- Developer page for https://yeonung-lim.github.io. scripts/build-site.mjs fills the double-brace
      placeholders from the approved privacy policy; see docs/WEB.md. It loads nothing from other sites.
-     The web game is on hold, so the page links only the policy and the privacy contact. -->
+     Platform links lead to the published policies and the iOS support page. -->
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
@@ -28,6 +28,10 @@
   li { padding: 10px 0; border-top: 1px solid #efe3d6; }
   li:first-child { border-top: 0; }
   a { color: var(--ink); }
+  .guide { display: grid; grid-template-columns: 5.2em 1fr; align-items: center; gap: 8px; min-height: 48px; text-decoration: none; line-height: 1.45; }
+  .guide strong { color: #215d4c; background: #ebf5eb; font-size: 14px; border-radius: 12px; padding: 6px 0; text-align: center; }
+  .guide > span { text-decoration: underline; text-underline-offset: 3px; }
+  .guide:hover > span { color: var(--accent); }
   .label { display: block; font-size: 14px; color: var(--soft); }
   footer { text-align: center; font-size: 14px; color: var(--soft); padding: 8px 20px 32px; }
 </style>
@@ -47,7 +51,9 @@
 
   <section class="card" aria-label="안내 · Information">
     <ul>
-      <li><a href="chick-jam/privacy/">Chick Jam 개인정보처리방침 · <span lang="en">Privacy policy</span></a></li>
+      <li><a class="guide" href="chick-jam/privacy/"><strong>Android</strong><span>개인정보처리방침<span class="label" lang="en">Privacy policy</span></span></a></li>
+      <li><a class="guide" href="chick-jam/ios/privacy/"><strong>iOS</strong><span>개인정보처리방침<span class="label" lang="en">Privacy policy</span></span></a></li>
+      <li><a class="guide" href="chick-jam/ios/support/"><strong>iOS</strong><span>게임 문의<span class="label" lang="en">Game support</span></span></a></li>
       <li><span class="label">개인정보 문의 · <span lang="en">Privacy inquiries</span></span><a href="mailto:woong232@gmail.com">woong232@gmail.com</a></li>
     </ul>
   </section>
